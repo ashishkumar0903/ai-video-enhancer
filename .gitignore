@@ -1,0 +1,12 @@
+
+node_modules/
+.next/
+venv/
+__pycache__/
+*.pyc
+.env
+backend/uploads/*
+backend/outputs/*
+backend/models/*
+!backend/uploads/.gitkeep
+!backend/outputs/.gitkeep
