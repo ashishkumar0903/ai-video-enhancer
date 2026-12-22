@@ -28,7 +28,7 @@ app.add_middleware(
         "https://ai-video-enhancer-frontend.onrender.com"
     ],
     allow_credentials=True,
-    allow_methods=["*"],
+    allow_methods=["GET", "POST", "OPTIONS"],
     allow_headers=["*"],
 )
 
